@@ -106509,7 +106509,7 @@ P(a){var s,r,q,p=this,o=null,n=p.f
 if(n==null)s=A.uG
 else{s=B.hO(6)
 r=t.p
-s=B.b([B.fS(B.b([B.h_(B.b([A.b3C,A.S2,B.dX(B.c6("\u0628\u064a\u062a\u0627 0.7.0",o,o,o,A.te.cq(A.ci),o,o),A.ad,o,new B.cG(A.hW,o,o,s,o,o,A.bu),o,o,A.YR,o)],r),A.ey,A.aD,A.bH,0,A.a0),A.S4,B.c6("\u0645\u0644\u0627\u062d\u0638\u0627\u062a \u0628\u0627\u0644\u062e\u0637\u060c \u0639\u0631\u0628\u064a \u0648\u0625\u0646\u062c\u0644\u064a\u0632\u064a",o,o,o,A.dP,o,o)],r),A.cF,A.aD,A.cy),A.nG,B.aeQ(o,o,A.a__,o,o,p.gaj5(),o,o,"\u0627\u0641\u062a\u062d \u0645\u0644\u0641 \u062f\u0641\u062a\u0631")],r)
+s=B.b([B.fS(B.b([B.h_(B.b([A.b3C,A.S2,B.dX(B.c6("\u0628\u064a\u062a\u0627 0.7.1",o,o,o,A.te.cq(A.ci),o,o),A.ad,o,new B.cG(A.hW,o,o,s,o,o,A.bu),o,o,A.YR,o)],r),A.ey,A.aD,A.bH,0,A.a0),A.S4,B.c6("\u0645\u0644\u0627\u062d\u0638\u0627\u062a \u0628\u0627\u0644\u062e\u0637\u060c \u0639\u0631\u0628\u064a \u0648\u0625\u0646\u062c\u0644\u064a\u0632\u064a",o,o,o,A.dP,o,o)],r),A.cF,A.aD,A.cy),A.nG,B.aeQ(o,o,A.a__,o,o,p.gaj5(),o,o,"\u0627\u0641\u062a\u062d \u0645\u0644\u0641 \u062f\u0641\u062a\u0631")],r)
 s.push(B.aeQ(o,o,A.a_1,o,o,new B.aAd(p,a),o,o,"\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0648\u0627\u0644\u062e\u0635\u0648\u0635\u064a\u0629"))
 s=B.h_(s,A.b0,A.aD,A.bH,0,o)
 q=p.w

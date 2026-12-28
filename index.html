@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html>
 <head>
+  <!-- pdf.js is bundled with the app so opening a PDF works offline and does
+       not depend on a CDN at runtime. -->
+  <script>
+    window.dartPdfJsBaseUrl = './pdfjs/';
+  </script>
   <!--
     If you are serving your web app in a path other than the root, change the
     href value below to reflect the base path you are serving from.
